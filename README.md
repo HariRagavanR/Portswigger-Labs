@@ -126,18 +126,22 @@ Security labs
 These labs represent core vulnerabilities frequently found in production web applications.
 Completing them has prepared me for:
 
-Junior Web Pentester / VAPT Intern roles
+>> Junior Web Pentester / VAPT Intern roles
 
-Bug bounty entry-level testing
+>> Bug bounty entry-level testing
 
-Real-world web application security assessments
+>> Real-world web application security assessments
 
 📈 Next Focus Areas
 
-Access Control & IDOR vulnerabilities
+>> Access Control & IDOR vulnerabilities
 
-Authentication & session management flaws
+>> Authentication & session management flaws
 
-Advanced SQL Injection scenarios
+>> Advanced SQL Injection scenarios
 
-File upload vulnerabilities
+>> File upload vulnerabilities
+
+
+Created By : Hari Ragavendiran R (Cyber Security & Tech Enthusiast) 
+Date: 21-12-2025
